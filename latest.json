@@ -1,0 +1,13 @@
+{
+  "version": "0.1.0",
+  "tag": "v0.1.0",
+  "published_at": "2026-12-14T06:35:13Z",
+  "force": false,
+  "notes": "YunYun API v0.1.0 正式发布（内置对应平台 Node.js 22 LTS，Windows 安装包默认简体中文）。\n\n主要变更：\n- feat(release): add public release repo auto-publish, latest.json manifest, down.syun.yun no-proxy updater, and SimpChinese NSIS\n- fix(engine): bypass cmd.exe via node npm-cli.js and move opencode engine to user app_local_data_dir\n- fix(linux): annotate logs Vec<String> for linux cfg branch in app_manager.rs\n- fix(ci): remove conflicting libappindicator3-dev and switch macOS runner to macos-latest\n- feat: initial release v0.1.0 with cross-platform Tauri CI and bundled Node.js",
+  "platforms": {
+    "windows-x64": "https://github.com/yunjiapeng/yunyun-api-releases/releases/download/v0.1.0/YunYun.API_0.1.0_x64-setup.exe",
+    "macos-arm64": "https://github.com/yunjiapeng/yunyun-api-releases/releases/download/v0.1.0/YunYun.API_0.1.0_aarch64.dmg",
+    "macos-x64": "https://github.com/yunjiapeng/yunyun-api-releases/releases/download/v0.1.0/YunYun.API_0.1.0_x64.dmg",
+    "linux-x64": "https://github.com/yunjiapeng/yunyun-api-releases/releases/download/v0.1.0/YunYun.API_0.1.0_amd64.AppImage"
+  }
+}
